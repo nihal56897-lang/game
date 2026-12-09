@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: the-floor-is-disappearing
+    runtime: static
+    branch: main
+    buildCommand: npm ci --include=dev && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22.22.0"
