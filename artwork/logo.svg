@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="The Floor Is Disappearing">
+  <defs>
+    <linearGradient id="warm" x2="0" y2="100%">
+      <stop stop-color="#fff3a7"/>
+      <stop offset="1" stop-color="#ffcf58"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-3 440 125)" font-family="DejaVu Sans, Arial Black, sans-serif" font-weight="900" text-anchor="middle" stroke="#29395b" stroke-width="9" stroke-linejoin="round" paint-order="stroke">
+    <text x="440" y="111" font-size="105" letter-spacing="-5" fill="#fff9dd">THE FLOOR</text>
+    <text x="440" y="198" font-size="84" letter-spacing="-6" fill="url(#warm)">IS DISAPPEARING!</text>
+  </g>
+  <path d="M74 35l7 17 17 7-17 7-7 17-7-17-17-7 17-7zM795 27l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#fff1a2" stroke="#556996" stroke-width="2"/>
+</svg>
